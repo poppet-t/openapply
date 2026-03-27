@@ -1,0 +1,1 @@
+import{b as r,g as n,d as o,r as s,j as i,N as c,f as d}from"./index-B-0cEchr.js";function u(){const e=r(),a=n(new URLSearchParams(e.search).get("redirect")),t=o(s())??"review";return i.jsx(c,{replace:!0,to:d(t,a)})}export{u as default};

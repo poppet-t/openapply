@@ -1,0 +1,37 @@
+{
+  "name": "@openapply/web",
+  "private": true,
+  "version": "0.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "lint": "eslint src --ext .ts,.tsx",
+    "typecheck": "tsc --project tsconfig.json",
+    "test": "vitest run"
+  },
+  "dependencies": {
+    "@openapply/ui": "workspace:*",
+    "lucide-react": "0.487.0",
+    "react": "18.3.1",
+    "react-dom": "18.3.1",
+    "react-router-dom": "7.13.0"
+  },
+  "devDependencies": {
+    "@eslint/js": "^9.23.0",
+    "@tailwindcss/vite": "4.1.12",
+    "@testing-library/jest-dom": "^6.6.3",
+    "@testing-library/react": "^16.3.0",
+    "@types/react": "^18.3.18",
+    "@types/react-dom": "^18.3.5",
+    "@vitejs/plugin-react": "4.7.0",
+    "eslint": "^9.23.0",
+    "jest-axe": "^10.0.0",
+    "jsdom": "^26.0.0",
+    "tailwindcss": "4.1.12",
+    "typescript-eslint": "^8.28.0",
+    "tw-animate-css": "1.3.8",
+    "vite": "6.3.5",
+    "vitest": "^3.1.4"
+  }
+}

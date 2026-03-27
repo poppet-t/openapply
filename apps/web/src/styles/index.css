@@ -1,0 +1,6 @@
+@import "tailwindcss" source(none);
+@source "../**/*.{ts,tsx}";
+@source "../../../packages/ui/src/**/*.{ts,tsx}";
+
+@import "tw-animate-css";
+@import "@openapply/ui/styles.css";
